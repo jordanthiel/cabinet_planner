@@ -1,6 +1,6 @@
-CABINET PLANNER    /    BUILDER BETA
+SCRIBE STUDIO    /    BUILDER BETA
 
-Sign in to Cabinet Planner. Open Projects, choose Upload project, and select
+Sign in to Scribe Studio. Open Projects, choose Upload project, and select
 Pantry.cabinet.json or Workshop.cabinet.json from this folder. Your design
 saves automatically to your account as you edit.
 
