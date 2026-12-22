@@ -1,8 +1,8 @@
 CABINET PLANNER    /    BUILDER BETA
 
-Unzip the folder. Open Cabinet Planner.html in a desktop browser such as
-Chrome or Edge. You can design and export without an account or an internet
-connection. Use the question mark in the editor for a quick tour.
+Sign in to Cabinet Planner. Open Projects, choose Upload project, and select
+Pantry.cabinet.json or Workshop.cabinet.json from this folder. Your design
+saves automatically to your account as you edit.
 
 TRY THE PANTRY
 
@@ -30,14 +30,8 @@ set its size, position and finish. Review any overlap warnings.
 
 TRY A COMMAND
 
-Open Commands on the left or at the bottom of the drawing. Select a
-cabinet, type “Use walnut with brass pulls” and press Enter. Use Undo
-to restore the previous design. This file runs simple commands locally.
-Try “Make this cabinet a little wider” or “Fit two shelves inside B01”.
-AI chat and modeling from photos require the signed-in online planner.
-There, you can combine requests in one message. Watch the working preview
-and open View activity to see what the assistant checked. Undo reverses
-all the changes from one request together.
+Open the design assistant. Select a cabinet, type “Use walnut with brass
+pulls” and press Enter. Undo reverses the changes from a request together.
 
 TRY YOUR OWN WALL
 
@@ -47,7 +41,7 @@ measurement. A single wall uses the remaining space for its right filler.
 
 TRY A ROOM
 
-Choose My projects and Room example. The workshop includes two cabinet
+Open Workshop.cabinet.json using Upload project. The workshop includes two cabinet
 runs, a window, an outlet, a switch, a vent and a swinging entry door.
 Use Room setup to set the room size or change which walls are present.
 
@@ -62,13 +56,10 @@ Verify the full swing, trim, counter and installation clearances on site.
 
 KEEP YOUR WORK
 
-Projects are saved in this browser when storage is available. The HTML file
-does not change. Use Export and Project backup to keep a JSON copy before
-switching devices or clearing browser data. A backup includes the reference
-photo and edit history. The planner never sends the file for you.
-
-To return an editable design without photos or history, choose Share
-planner, then Current design. Check all feature labels and give the copy a non-identifying name.
+Open your project menu and choose Download project file for a full backup
+including the edit history and reference photo. Choose Share design for a
+copy of the current design to send to someone else. The recipient can
+upload the file to their account. Check feature labels before sharing.
 
 WHAT TO CHECK
 

@@ -1,0 +1,10 @@
+{
+  "name": "cabinet-planner-workspace",
+  "private": true,
+  "scripts": {
+    "deploy": "vercel deploy --cwd planner --prod --project prj_54XUBAVLSsOTdMkNskD4mk2udRGm --scope jordandt83-1762s-projects --yes"
+  },
+  "devDependencies": {
+    "vercel": "69.1.0"
+  }
+}
