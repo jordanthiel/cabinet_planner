@@ -1,32 +1,33 @@
 1:"$Sreact.fragment"
-2:"static/chunks/a8497c1e-093bc5fa20883b6f.js"
-3:"static/chunks/104-6552674f53b43517.js"
-4:"static/chunks/971-f9c8e2ec5df0b1ea.js"
-5:"static/chunks/898-5ca8ce370c2b93b4.js"
-6:"static/chunks/app/layout-a2c61d0c07e97843.js"
+2:"static/chunks/f55956c6-181767a45d45e704.js"
+3:"static/chunks/656-0c5a330af146e03a.js"
+4:"static/chunks/756-4f458a6f97f42f61.js"
+5:"static/chunks/452-139b1fc3e8cf6fd1.js"
+6:"static/chunks/app/layout-2bf173a17db1a2d5.js"
 7:"WorkspaceProvider"
-8:I[73898,["793","$2","104","$3","971","$4","898","$5","177","$6"],"$7"]
-9:I[38850,[],""]
-a:I[5552,[],""]
+8:I[20452,["364","$2","656","$3","756","$4","452","$5","177","$6"],"$7"]
+9:I[72070,[],""]
+a:I[8716,[],""]
 11:"$Sreact.suspense"
-12:"static/chunks/38-21f3dc2aab64f6c4.js"
-13:"static/chunks/153-5ea3254365d0f6e2.js"
-14:"static/chunks/332-b57beec0566a16c9.js"
-15:"static/chunks/app/editor/page-600c6bda58445ca5.js"
-16:I[52494,["793","$2","104","$3","971","$4","38","$12","898","$5","153","$13","332","$14","766","$15"],"default"]
-17:I[91371,[],"OutletBoundary"]
+12:"static/chunks/818-1cc239b600f2c4d1.js"
+13:"static/chunks/617-01e0f4a65d1eb0f5.js"
+14:"static/chunks/108-f7e6fe1d538ba4e2.js"
+15:"static/chunks/app/editor/page-aa9fc6f8e70f8a6f.js"
+16:I[83965,["364","$2","656","$3","756","$4","818","$12","452","$5","617","$13","108","$14","766","$15"],"default"]
+17:I[73615,[],"OutletBoundary"]
 1a:"ViewportBoundary"
-1b:I[91371,[],"$1a"]
+1b:I[73615,[],"$1a"]
 1c:"MetadataBoundary"
-1d:I[91371,[],"$1c"]
-1e:I[35922,[],"IconMark"]
-:HL["/_next/static/css/998f62154b2c7657.css","style"]
+1d:I[73615,[],"$1c"]
+1e:I[13806,[],"IconMark"]
+:HL["/_next/static/css/e8ed8b4633ca96bc.css","style"]
+:HL["/_next/static/css/eb39d50b7d23d402.css","style"]
 c:X
 f:X
 f:C
-10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$11",null,{"fallback":["$","main",null,{"className":"starting","children":"Opening editor…"}],"children":["$","$L16",null,{}]}],null,["$","$L17",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$11",null,{"fallback":["$","main",null,{"className":"starting","children":"Opening editor…"}],"children":["$","$L16",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/eb39d50b7d23d402.css","precedence":"next"}]],["$","$L17",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
 d:[["children",{"s":"editor","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/998f62154b2c7657.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Editor · Scribe Studio"}],["$","meta","1",{"name":"description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","2",{"name":"application-name","content":"Scribe Studio"}],["$","meta","3",{"property":"og:title","content":"Scribe Studio"}],["$","meta","4",{"property":"og:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","5",{"property":"og:site_name","content":"Scribe Studio"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Scribe Studio"}],["$","meta","9",{"name":"twitter:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","link","10",{"rel":"icon","href":"/icon.svg?31ab0f48c18d024a","type":"image/svg+xml","sizes":"any"}],["$","$L1e","11",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"u":"$@20","b":"qbfMK6GgghWk0649-r23O"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e8ed8b4633ca96bc.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Editor · Scribe Studio"}],["$","meta","1",{"name":"description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","2",{"name":"application-name","content":"Scribe Studio"}],["$","meta","3",{"property":"og:title","content":"Scribe Studio"}],["$","meta","4",{"property":"og:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","5",{"property":"og:site_name","content":"Scribe Studio"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Scribe Studio"}],["$","meta","9",{"name":"twitter:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","link","10",{"rel":"icon","href":"/icon.svg?31ab0f48c18d024a","type":"image/svg+xml","sizes":"any"}],["$","$L1e","11",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"u":"$@20","b":"bLS0uN1gKUrl1rNpnUMW1"}
 18:null
 c:300
 20:true
