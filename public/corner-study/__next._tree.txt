@@ -1,4 +1,4 @@
 :HL["/_next/static/css/e8ed8b4633ca96bc.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"study","t":"d","k":"corner-study","s":["_not-found","_global-error","account","editor","icon.svg","projects","review"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"OQiELhQ-P7b1MzLhrCvKn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"yxjf3whq0whIlneAt4g08","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
