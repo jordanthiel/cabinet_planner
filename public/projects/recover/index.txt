@@ -1,36 +1,36 @@
 1:"$Sreact.fragment"
-2:"static/chunks/75504863-6d912c42cae09861.js"
-3:"static/chunks/5587-9d90e25f68e97c8a.js"
-4:"static/chunks/9725-967c433f834ead7b.js"
-5:"static/chunks/2575-5a0198e0424f9171.js"
-6:"static/chunks/364-604278d43a15e036.js"
-7:"static/chunks/app/layout-f22eec4f692cd20e.js"
+2:"static/chunks/ce8ce082-d1d3571b73a35e92.js"
+3:"static/chunks/9704-d9d7135592f050c3.js"
+4:"static/chunks/2316-57e91f5ef7f0f9ae.js"
+5:"static/chunks/6701-93774c5afc24287c.js"
+6:"static/chunks/7911-ae10f1d7e7b80ff4.js"
+7:"static/chunks/app/layout-94221600114468c5.js"
 8:"WorkspaceProvider"
-9:I[80364,["5385","$2","5587","$3","9725","$4","2575","$5","364","$6","7177","$7"],"$8"]
-a:I[99630,[],""]
-b:I[1380,[],""]
-10:I[80671,[],"ClientPageRoot"]
-11:"static/chunks/5182-a18fffafe629e9de.js"
-12:"static/chunks/8985-12b2efc35c3c4ea7.js"
-13:"static/chunks/app/projects/recover/page-873f0cf7b60eca6a.js"
-14:I[15837,["5385","$2","5587","$3","9725","$4","2575","$5","364","$6","5182","$11","8985","$12","4938","$13"],"default"]
-17:I[30887,[],"OutletBoundary"]
+9:I[7911,["3809","$2","9704","$3","2316","$4","6701","$5","7911","$6","7177","$7"],"$8"]
+a:I[25541,[],""]
+b:I[57665,[],""]
+10:I[11212,[],"ClientPageRoot"]
+11:"static/chunks/1397-5d71b2e2fd3f474c.js"
+12:"static/chunks/6231-9976678e6a88169c.js"
+13:"static/chunks/app/projects/recover/page-8fe2aa4bdee7b344.js"
+14:I[86318,["3809","$2","9704","$3","2316","$4","6701","$5","7911","$6","1397","$11","6231","$12","4938","$13"],"default"]
+17:I[10872,[],"OutletBoundary"]
 18:"$Sreact.suspense"
 1a:"ViewportBoundary"
-1b:I[30887,[],"$1a"]
+1b:I[10872,[],"$1a"]
 1d:"MetadataBoundary"
-1e:I[30887,[],"$1d"]
-20:I[15718,[],"default",1]
-:HL["/_next/static/css/d5bdaf0e3cd83d96.css","style"]
+1e:I[10872,[],"$1d"]
+20:I[82535,[],"default",1]
+:HL["/_next/static/css/7904e6f607624951.css","style"]
 d:X
 f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"Component":"$14","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@15","$@16"]}}],null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
 e:[["children",{"s":"recover","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
 c:[["children",{"s":"projects","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
-0:{"P":null,"c":["","projects","recover",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/d5bdaf0e3cd83d96.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L9",null,{"children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dUQzUYpDg14j1YQMMiLbo"}
+0:{"P":null,"c":["","projects","recover",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/7904e6f607624951.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L9",null,{"children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"WNmQdlj5KeRH6uNQ58lJD"}
 d:C
 15:{}
 16:"$f:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:I[60214,[],"IconMark"]
+21:I[60641,[],"IconMark"]
 19:null
-1f:[["$","title","0",{"children":"Recover projects · Scribe Studio"}],["$","meta","1",{"name":"description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","2",{"name":"application-name","content":"Scribe Studio"}],["$","meta","3",{"property":"og:title","content":"Scribe Studio"}],["$","meta","4",{"property":"og:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","5",{"property":"og:site_name","content":"Scribe Studio"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Scribe Studio"}],["$","meta","9",{"name":"twitter:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","link","10",{"rel":"icon","href":"/icon.svg?31ab0f48c18d024a","type":"image/svg+xml","sizes":"any"}],["$","$L21","11",{}]]
+1f:[["$","title","0",{"children":"Recover projects · Scribe Studio"}],["$","meta","1",{"name":"description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","2",{"name":"application-name","content":"Scribe Studio"}],["$","meta","3",{"property":"og:title","content":"Scribe Studio"}],["$","meta","4",{"property":"og:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","meta","5",{"property":"og:site_name","content":"Scribe Studio"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Scribe Studio"}],["$","meta","9",{"name":"twitter:description","content":"Design cabinets and built-ins in 3D, plan a room with the design assistant, and export drawings and draft cut lists."}],["$","link","10",{"rel":"icon","href":"/icon.svg?4e741e6db82152cb","type":"image/svg+xml","sizes":"any"}],["$","link","11",{"rel":"apple-touch-icon","href":"/apple-icon.png?8f698cff20c5cc2d","type":"image/png","sizes":"180x180"}],["$","$L21","12",{}]]

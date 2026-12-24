@@ -1,4 +1,4 @@
-:HL["/_next/static/css/d5bdaf0e3cd83d96.css","style"]
+:HL["/_next/static/css/7904e6f607624951.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"study","t":"d","k":"sideboard-study","s":["_not-found","_global-error","account","editor","icon.svg","projects","review","samples"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"dUQzUYpDg14j1YQMMiLbo","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"study","t":"d","k":"sideboard-study","s":["_not-found","_global-error","account","apple-icon.png","editor","icon.svg","pricing","projects","review","samples"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"WNmQdlj5KeRH6uNQ58lJD","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

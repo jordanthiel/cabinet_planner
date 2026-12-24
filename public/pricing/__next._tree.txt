@@ -1,0 +1,6 @@
+:HL["/_next/static/css/7904e6f607624951.css","style"]
+:HL["/_next/static/css/b89d80075efdb75b.css","style"]
+:HL["/office-study.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"pricing","h":96,"c":"$Q2"}]]
+0:{"b":"WNmQdlj5KeRH6uNQ58lJD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
